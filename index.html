@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naming Ceremony - Flora Milcah</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(135deg, #d7e1fc, #fce4ec);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+
+    .welcome {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #fce4ec, #d7e1fc);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.imgur.com/8vLQ4W7.png') repeat;
+      animation: twinkle 10s linear infinite;
+      opacity: 0.3;
+      z-index: 0;
+    }
+
+    .welcome h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4em;
+      color: #8e44ad;
+      animation: fadeInDown 2s ease-out;
+      z-index: 1;
+    }
+
+    .welcome p {
+      font-size: 1.5em;
+      color: #555;
+      margin-top: 10px;
+      animation: fadeInUp 2s ease;
+      z-index: 1;
+    }
+
+    .card {
+      background: white;
+      margin: 30px auto;
+      max-width: 600px;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: transform 0.4s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    h2 {
+      color: #7a4ca3;
+      font-size: 2em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #333;
+      margin: 10px 0;
+    }
+
+    .rsvp-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #7a4ca3;
+      color: white;
+      border-radius: 30px;
+      font-size: 1em;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .rsvp-button:hover {
+      background-color: #5e3484;
+    }
+
+    footer {
+      background-color: #f8eafc;
+      padding: 20px;
+      text-align: center;
+      color: #444;
+      font-size: 1em;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes twinkle {
+      from { background-position: 0 0; }
+      to { background-position: -1000px 1000px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🎵 Background Music -->
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="welcome section" id="welcome">
+    <div class="stars"></div>
+    <h1>Welcome</h1>
+    <p>You are joyfully invited to</p>
+  </div>
+
+  <div class="section card" id="name">
+    <h2>Flora Milcah</h2>
+    <p>Daughter of Franklin Raj & Mary Nishanthi</p>
+  </div>
+
+  <div class="section card" id="event">
+    <h2>Event Details</h2>
+    <p><strong>Date:</strong> Sunday, 10th August 2025</p>
+    <p><strong>Time:</strong> 10:00 AM</p>
+    <p><strong>Church Service:</strong><br>ZION AG Church,<br>No 8, Budher Street, Kamarajapuram, Sembakkam,<br>Chennai, Tamil Nadu 600073</p>
+    <p><strong>Reception:</strong><br>Thangam Party Hall,<br>141, Velachery - Tambaram Main Rd,<br>near BOAZ CBSE PUBLIC SCHOOL,<br>New Kunagkurichi, Gowriwakkam, Sembakkam,<br>Chennai, Tamil Nadu 600073</p>
+  </div>
+
+  <div class="section card" id="rsvp">
+    <h2>RSVP</h2>
+    <p>Please confirm your presence</p>
+    <a href="tel:+919003221519" class="rsvp-button">Call Now</a>
+  </div>
+
+  <footer>
+    “Let the little children come to me” – Matthew 19:14
+  </footer>
+
+</body>
+</html>
